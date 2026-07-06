@@ -1,0 +1,21 @@
+print("🤖 Shehzad AI Agent")
+print("Type 'exit' band karne ke liye.\n")
+
+while True:
+    question = input("Aap: ")
+
+    if question.lower() == "exit":
+        print("AI: Allah Hafiz! 👋")
+        break
+
+    elif "hello" in question.lower() or "hi" in question.lower():
+        print("AI: Assalam-o-Alaikum! Kaise ho? 😊")
+
+    elif "name" in question.lower():
+        print("AI: Mera naam Shehzad AI Agent hai.")
+
+    elif "python" in question.lower():
+        print("AI: Python ek programming language hai jisse AI aur software bante hain.")
+
+    else:
+        print("AI: Is sawal ka jawab mujhe abhi nahi aata. Lekin main seekh raha hoon. 😊")

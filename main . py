@@ -1,0 +1,3 @@
+print("Assalam-o-Alaikum Shehzad!")
+name = input("Apna naam likho: ")
+print(f"Assalam-o-Alaikum, {name}! Mera pehla Python program chal gaya. 🎉")
